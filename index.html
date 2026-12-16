@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso: respirar y latir</title>
+<meta name="claude:search" content="Página de repaso para quinto de primaria sobre el sistema respiratorio, el sistema circulatorio, el diafragma y la frecuencia cardíaca. Tiene tarjetas de estudio con emojis de cada parte del cuerpo y un cuestionario interactivo de 60 preguntas de distintos tipos: opción múltiple, verdadero o falso, relacionar, ordenar, clasificar y escribir. Colorida y amigable para niños, como una guía de estudio o examen de ciencias naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#11152a);--ink:light-dark(#1b1f3b,#eef0fb);--soft:light-dark(#f2f5fc,#1c2140);--line:light-dark(#dfe4f2,#2c3360);--mut:light-dark(#566083,#a9b0d4);--r:#2f80ed;--c:#e63946;--d:#0f9d92;--f:#d97b00;--ok:#1f9d55;--bad:#e63946}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,6vw,44px)}h3{font-size:22px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--f);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:10px}
+.top a{flex:none;text-decoration:none;color:var(--ink);font-weight:800;font-size:15px;padding:8px 14px;border-radius:99px;background:var(--soft)}
+.top a.q{background:var(--f);color:#fff}
+.hero{background:linear-gradient(160deg,#2f80ed 0 50%,#e63946 50%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:36px 40px}
+.hero h1{font-size:clamp(38px,7vw,58px)}
+.hero p{font-size:18px;max-width:34em;margin:14px 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.big{display:inline-block;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:14px;background:#fff;color:#1b1f3b;border:0;cursor:pointer;min-height:48px}
+.big.alt{background:#1b1f3b;color:#fff}
+.body{position:relative;aspect-ratio:1;max-width:380px;width:100%;justify-self:center;background:rgba(255,255,255,.16);border-radius:50%;display:grid;place-items:center}
+.body span{position:absolute;font-size:clamp(40px,9vw,72px);line-height:1}
+.body .lu{top:16%;left:16%}.body .he{top:34%;left:50%;font-size:clamp(56px,13vw,104px);animation:beat 1s infinite}.body .bl{bottom:16%;left:22%}.body .ai{top:12%;right:14%}.body .st{bottom:14%;right:16%}
+.body small{position:absolute;bottom:4%;font-weight:800;font-size:14px;background:#fff;color:#e63946;border-radius:99px;padding:4px 12px}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.15)}30%{transform:scale(1)}45%{transform:scale(1.1)}}
+@media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.body{max-width:260px}}
+</style>
+<nav class="top"><div class="wrap">
+<a class="q" href="#tarjetas" style="background:var(--r)">📇 Tarjetas</a><a class="q" href="#guiado" style="background:var(--d)">🧠 Repaso guiado</a><a class="q" href="#cuestionario">📝 Cuestionario</a>
+</div></nav>
+<header class="hero"><div class="wrap">
+<div>
+<h1>Respirar y latir: mi cuerpo por dentro</h1>
+<p>Repaso de 5.º de primaria: sistema respiratorio, sistema circulatorio, el diafragma y la frecuencia cardíaca. Primero lee las tarjetas y después pon a prueba lo que sabes con 60 preguntas.</p>
+<div class="btns"><a class="big" href="#tarjetas">📇 Repasar con tarjetas</a><a class="big" href="#guiado">🧠 Repaso guiado</a><a class="big alt" href="#cuestionario">📝 Ir al cuestionario</a></div>
+</div>
+<div class="body" aria-hidden="true"><span class="ai">🌬️</span><span class="lu">🫁</span><span class="he">❤️</span><span class="bl">🩸</span><span class="st">🏃</span><small>¡Tu corazón late ~100,000 veces al día!</small></div>
+</div></header>
+
+<style>
+#tarjetas{padding:40px 0 48px;background:color-mix(in srgb,var(--r) 8%,var(--bg))}
+.deck{max-width:640px;margin:16px auto 0}
+.card{position:relative;background:var(--bg);border-radius:26px;box-shadow:0 10px 30px rgba(20,30,80,.16);overflow:hidden;min-height:380px;display:flex;flex-direction:column;touch-action:pan-y;animation:cin .45s ease-out}
+.card .band{height:14px;background:var(--k)}
+.card .in{padding:18px 22px 20px;flex:1;display:flex;flex-direction:column}
+.card .ce{font-size:84px;line-height:1.1;text-align:center;animation:pop .5s .1s both}
+.card h3{font-size:clamp(28px,6vw,36px);text-align:center;color:var(--k);margin:4px 0 12px;animation:up .4s .35s both}
+.card ul{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:8px}
+.card li{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:18px;font-weight:700;animation:up .45s both}
+.card .vis{animation:up .45s both}
+.card .rep{position:absolute;top:22px;right:14px;font-size:12px;font-weight:800;background:var(--f);color:#fff;border-radius:99px;padding:3px 10px}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:auto;padding-top:10px;animation:up .4s both}
+.yn button{border:0;border-radius:16px;padding:14px 10px;font-size:19px;font-weight:800;cursor:pointer;min-height:56px;color:#fff}
+.yn .no{background:var(--bad)}.yn .ok{background:var(--ok)}
+.card.gone-r{transform:translateX(120%) rotate(12deg);opacity:0;transition:.3s}
+.card.gone-l{transform:translateX(-120%) rotate(-12deg);opacity:0;transition:.3s}
+.hint{text-align:center;color:var(--mut);font-size:14px;margin:10px 0 0}
+.cnt{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;font-weight:800;margin-top:10px}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes cin{from{opacity:0;transform:scale(.92) translateY(20px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+details.all{max-width:1240px;margin:0 auto}
+details.all>summary{cursor:pointer;font-weight:800;font-size:18px;padding:18px;text-align:center;list-style:none;background:var(--soft);border-radius:16px;margin:24px 18px}
+</style>
+<section id="tarjetas"><div class="wrap">
+<h2 style="text-align:center">📇 Repaso en tarjetas</h2>
+<p style="text-align:center;color:var(--mut);margin:8px auto 0;max-width:36em">Cada tarjeta aparece poco a poco. Si ya la entendiste, dale <b>✅ Okay</b>. Si no, <b>🔁 No okay</b> y vuelve a salir más adelante. También puedes deslizar a la derecha o a la izquierda.</p>
+<div class="deck" id="fc"></div>
+</div></section>
+<details class="all"><summary>📋 Ver todo el resumen en lista</summary>
+<style>
+.sec{padding:44px 0;border-top:6px solid var(--k)}
+.sec .lead{color:var(--mut);max-width:44em;margin:8px 0 22px}
+.sec h2 span{color:var(--k)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+.part{background:var(--soft);border-radius:16px;padding:14px 16px;border-left:6px solid var(--k)}
+.part b{display:block;font-size:18px}
+.part i{font-style:normal;font-size:32px;display:block;line-height:1.2}
+.part p{margin:4px 0 0;font-size:15px;color:var(--mut)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.box{border:2px solid var(--line);border-radius:18px;padding:18px}
+.box h3{margin-bottom:8px}
+.box ul{margin:0;padding-left:0;list-style:none}
+.box li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.box li:last-child{border:0}
+.danger{border-color:var(--bad)}.danger h3{color:var(--bad)}
+.care{border-color:var(--ok)}.care h3{color:var(--ok)}
+</style>
+<section class="sec" id="respiratorio" style="--k:var(--r)"><div class="wrap">
+<h2><span>🫁</span> Sistema respiratorio</h2>
+<p class="lead">Su trabajo es meter <b>oxígeno</b> al cuerpo y sacar el <b>dióxido de carbono</b>, un desecho que producen nuestras células.</p>
+<div class="grid">
+<div class="part"><i>👃</i><b>Nariz (fosas nasales)</b><p>Por aquí entra el aire. Sus vellos y moco lo limpian, y lo calientan y humedecen.</p></div>
+<div class="part"><i>👄</i><b>Faringe</b><p>Conducto detrás de la boca. Lo comparten el aire y la comida.</p></div>
+<div class="part"><i>🗣️</i><b>Laringe</b><p>Tiene las cuerdas vocales, que vibran para que podamos hablar.</p></div>
+<div class="part"><i>🧪</i><b>Tráquea</b><p>Tubo con anillos de cartílago que lleva el aire hacia el pecho.</p></div>
+<div class="part"><i>🌿</i><b>Bronquios y bronquiolos</b><p>La tráquea se divide en dos bronquios, uno por pulmón, y estos en ramitas más finas: los bronquiolos.</p></div>
+<div class="part"><i>🫁</i><b>Pulmones</b><p>Dos órganos esponjosos en el pecho donde llega el aire.</p></div>
+<div class="part"><i>🫧</i><b>Alvéolos</b><p>Saquitos de aire diminutos. Aquí el oxígeno pasa a la sangre y el dióxido de carbono sale.</p></div>
+<div class="part"><i>💨</i><b>Diafragma</b><p>Músculo debajo de los pulmones que nos ayuda a respirar.</p></div>
+</div>
+<div class="cols">
+<div class="box"><h3>⚙️ Funciones</h3><ul><li>Inhalar: tomar el oxígeno del aire.</li><li>Exhalar: expulsar el dióxido de carbono.</li><li>Intercambio de gases en los alvéolos.</li><li>Limpiar, calentar y humedecer el aire.</li><li>Permitirnos hablar (laringe).</li></ul></div>
+<div class="box danger"><h3>⚠️ Peligros</h3><ul><li>🚬 Humo del cigarro, aunque solo lo respires cerca de alguien que fuma.</li><li>🏭 Contaminación del aire, polvo y químicos fuertes.</li><li>🦠 Virus y bacterias: gripa, resfriado, neumonía.</li><li>🌡️ Cambios bruscos de temperatura.</li><li>🤧 Asma y alergias: los bronquios se cierran y cuesta respirar.</li></ul></div>
+<div class="box care"><h3>✅ Cuidados</h3><ul><li>Respirar por la nariz.</li><li>Hacer ejercicio al aire libre.</li><li>Alejarse del humo.</li><li>Lavarse las manos y toser en el codo.</li><li>Abrigarse cuando hace frío.</li></ul></div>
+</div>
+<button class="prac" data-rt="r">🧠 Practicar los datos de respiratorio</button>
+</div></section>
+
+<section class="sec" id="circulatorio" style="--k:var(--c)"><div class="wrap">
+<h2><span>❤️</span> Sistema circulatorio</h2>
+<p class="lead">Lleva <b>oxígeno y nutrientes</b> a todas las células y recoge sus <b>desechos</b>. Lo forman el corazón, los vasos sanguíneos y la sangre.</p>
+<div class="grid">
+<div class="part"><i>❤️</i><b>Corazón</b><p>Músculo del tamaño de tu puño que bombea la sangre sin parar. Tiene 4 cavidades.</p></div>
+<div class="part"><i>📥</i><b>Aurículas (2)</b><p>Cavidades de arriba: reciben la sangre que llega al corazón.</p></div>
+<div class="part"><i>📤</i><b>Ventrículos (2)</b><p>Cavidades de abajo: bombean la sangre hacia fuera del corazón.</p></div>
+<div class="part"><i>🔴</i><b>Arterias</b><p>Llevan la sangre <b>desde</b> el corazón hacia el cuerpo.</p></div>
+<div class="part"><i>🔵</i><b>Venas</b><p>Regresan la sangre <b>hacia</b> el corazón.</p></div>
+<div class="part"><i>🕸️</i><b>Capilares</b><p>Vasos finísimos, como cabellos, que llegan a cada célula.</p></div>
+<div class="part"><i>🩸</i><b>Sangre</b><p>Plasma (parte líquida), glóbulos rojos, glóbulos blancos y plaquetas.</p></div>
+<div class="part"><i>🛡️</i><b>Partes de la sangre</b><p>🔴 Rojos: llevan oxígeno · ⚪ Blancos: defienden · 🩹 Plaquetas: tapan heridas.</p></div>
+</div>
+<div class="cols">
+<div class="box"><h3>⚙️ Funciones</h3><ul><li>Transportar oxígeno y nutrientes.</li><li>Recoger desechos y dióxido de carbono.</li><li>Defender al cuerpo de microbios (glóbulos blancos).</li><li>Ayudar a mantener la temperatura del cuerpo.</li><li><b>Circulación menor:</b> corazón → pulmones → corazón. <b>Mayor:</b> corazón → todo el cuerpo → corazón.</li></ul></div>
+<div class="box danger"><h3>⚠️ Peligros</h3><ul><li>🍟 Comida chatarra y con mucha grasa: tapa las arterias.</li><li>🧂 Exceso de sal: presión alta (hipertensión).</li><li>🛋️ Sedentarismo y obesidad.</li><li>🚬 Fumar.</li><li>😣 Mucho estrés.</li><li>🩹 Heridas y hemorragias: perder mucha sangre.</li></ul></div>
+<div class="box care"><h3>✅ Cuidados</h3><ul><li>Moverse todos los días.</li><li>Comer frutas, verduras y poca sal.</li><li>Tomar agua.</li><li>Dormir bien.</li><li>Ante una herida: presionar con tela limpia y avisar a un adulto.</li></ul></div>
+</div>
+<button class="prac" data-rt="c">🧠 Practicar los datos de circulatorio</button>
+</div></section>
+
+<style>
+.diag{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.phase{background:var(--soft);border-radius:18px;padding:18px;text-align:center}
+.phase h3{color:var(--d)}
+.chest{position:relative;height:170px;max-width:260px;margin:10px auto;border:3px solid var(--line);border-radius:90px 90px 12px 12px;overflow:hidden}
+.chest .lg{position:absolute;top:18px;left:50%;transform:translateX(-50%);font-size:60px;transition:transform .6s}
+.chest .dm{position:absolute;left:8%;right:8%;height:60px;border:5px solid var(--d);border-bottom:0;border-radius:50% 50% 0 0;transition:top .6s}
+.in .dm{top:122px;height:30px}.out .dm{top:96px}
+.in .lg{transform:translateX(-50%) scale(1.2)}.out .lg{transform:translateX(-50%) scale(.9)}
+.phase p{margin:6px 0 0}
+</style>
+<section class="sec" id="diafragma" style="--k:var(--d)"><div class="wrap">
+<h2><span>💨</span> El diafragma</h2>
+<p class="lead">Es un <b>músculo con forma de cúpula</b> que está debajo de los pulmones y separa el <b>tórax</b> (pecho) del <b>abdomen</b> (panza). Es el músculo principal de la respiración.</p>
+<div class="diag">
+<div class="phase"><h3>⬇️ Inhalar (entra aire)</h3><div class="chest in" aria-label="Diafragma abajo, pulmones grandes"><span class="lg">🫁</span><span class="dm"></span></div><p>El diafragma <b>se contrae y baja</b> (se aplana). El pecho se agranda y el aire <b>entra</b> a los pulmones.</p></div>
+<div class="phase"><h3>⬆️ Exhalar (sale aire)</h3><div class="chest out" aria-label="Diafragma arriba, pulmones pequeños"><span class="lg">🫁</span><span class="dm"></span></div><p>El diafragma <b>se relaja y sube</b>. El pecho se hace más pequeño y el aire <b>sale</b>.</p></div>
+</div>
+<div class="cols"><div class="box"><h3>💡 Datos curiosos</h3><ul><li>El <b>hipo</b> son contracciones repentinas del diafragma, sin querer.</li><li>Si pones la mano en tu panza y respiras profundo, sientes cómo se infla: el diafragma bajó y empujó los órganos del abdomen.</li><li>Trabaja solo, aunque estés dormido, pero también puedes controlarlo un poco (por ejemplo, al aguantar la respiración).</li></ul></div></div>
+<button class="prac" data-rt="d">🧠 Practicar los datos de diafragma</button>
+</div></section>
+
+<style>
+.bars{display:grid;gap:10px;margin:6px 0 4px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;font-weight:700}
+.bar div{height:34px;border-radius:10px;background:var(--f);color:#fff;display:flex;align-items:center;justify-content:flex-end;padding:0 10px;font-size:15px;white-space:nowrap}
+.note{font-size:14px;color:var(--mut)}
+.range{display:grid;grid-template-columns:1fr 2fr 1fr;border-radius:14px;overflow:hidden;font-weight:800;font-size:15px;text-align:center;margin:10px 0}
+.range div{padding:12px 6px}
+.range .lo{background:#5b8def;color:#fff}.range .mid{background:var(--ok);color:#fff}.range .hi{background:var(--bad);color:#fff}
+</style>
+<section class="sec" id="frecuencia" style="--k:var(--f)"><div class="wrap">
+<h2><span>💓</span> Frecuencia cardíaca</h2>
+<p class="lead">Es el número de veces que late tu corazón en <b>un minuto</b> (latidos por minuto, <b>lpm</b>). Se mide tomando el <b>pulso</b> en la muñeca o en el cuello y contando los latidos durante 1 minuto (o 15 segundos × 4).</p>
+<div class="cols" style="margin-top:0">
+<div class="box"><h3>🏃 Más ejercicio = más latidos</h3>
+<div class="bars">
+<div class="bar"><span>😴 Durmiendo</span><div style="width:36%">~65</div></div>
+<div class="bar"><span>🪑 En reposo</span><div style="width:47%">~85</div></div>
+<div class="bar"><span>🚶 Caminando</span><div style="width:61%">~110</div></div>
+<div class="bar"><span>⚽ Corriendo</span><div style="width:89%">~160</div></div>
+</div>
+<p class="note">Ejemplo aproximado de un niño de 10 años. Los músculos piden más oxígeno al moverse, por eso el corazón late más rápido. Al descansar, vuelve a bajar poco a poco.</p></div>
+<div class="box"><h3>📏 ¿Normal o anormal? (en reposo)</h3>
+<div class="range"><div class="lo">Muy lenta<br>Bradicardia</div><div class="mid">Normal niños: ~70 a 110 lpm<br><small>adultos: 60 a 100</small></div><div class="hi">Muy rápida<br>Taquicardia</div></div>
+<p class="note">Subir mucho al hacer ejercicio es <b>normal</b>. Lo anormal es que el corazón vaya muy rápido o muy lento <b>estando quieto</b>, o que haya mareo, desmayo o dolor de pecho: hay que avisar a un adulto o ir al médico.</p></div>
+</div>
+<div class="cols">
+<div class="box danger"><h3>⬆️ Aumenta con…</h3><ul><li>🏃 Ejercicio (más intenso → más rápido)</li><li>😱 Miedo, nervios, enojo o mucha emoción</li><li>🤒 Fiebre</li><li>🥵 Calor y deshidratación</li><li>☕ Cafeína: refrescos de cola, café, bebidas energéticas</li></ul></div>
+<div class="box care"><h3>⬇️ Disminuye con…</h3><ul><li>😴 Dormir</li><li>🪑 Descansar y estar quieto</li><li>🧘 Relajarse y respirar lento y profundo</li><li>🏅 Entrenar seguido: los deportistas tienen un corazón fuerte que late menos en reposo</li></ul></div>
+</div>
+<button class="prac" data-rt="f">🧠 Practicar los datos de frecuencia cardíaca</button>
+</div></section>
+
+</details>
+
+<style>
+#guiado{background:color-mix(in srgb,var(--d) 10%,var(--bg));padding:44px 0 60px;border-top:6px solid var(--d)}
+.fact{font-size:21px;line-height:1.8;background:var(--soft);border-radius:16px;padding:16px 18px;margin:10px 0 16px}
+.fact b{color:var(--d)}
+.gap{display:inline-block;min-width:3.4em;padding:0 6px;margin:0 2px;border-radius:8px;background:var(--line);text-align:center;line-height:1.5;vertical-align:baseline}
+.gap.now{background:var(--f);color:#fff;font-weight:800;animation:pop .4s}
+.gap.gy{background:var(--ok);color:#fff;font-weight:800}.gap.gn{background:var(--bad);color:#fff;font-weight:800}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+.lvl{display:inline-block;font-size:13px;font-weight:800;border-radius:99px;padding:3px 10px;background:var(--soft);margin-left:4px}
+.prac{display:inline-block;margin-top:20px;background:var(--k);color:#fff;border:0;border-radius:14px;padding:12px 20px;font-weight:800;cursor:pointer;min-height:48px;font-size:16px}
+.frow{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px;align-items:center;margin:8px 0}
+.frow span{font-size:26px;font-weight:800;color:var(--f);text-align:center}
+</style>
+<section id="guiado"><div class="wrap">
+<h2 style="text-align:center">🧠 Repaso guiado: dato por dato</h2>
+<p style="text-align:center;color:var(--mut);margin:8px auto 0;max-width:38em">Lee el dato y da Ok. Cada ronda se borra una palabra y adivinas cuál falta. Cuando ya se borró el 30 % de las palabras clave, se borran de dos en dos con retos de relacionar, clasificar y escribir.</p>
+<div class="qz" id="guide" aria-live="polite"></div>
+</div></section>
+
+<style>
+#cuestionario{background:var(--soft);padding:44px 0 60px;border-top:6px solid var(--f)}
+.qz{max-width:760px;margin:16px auto 0;background:var(--bg);border-radius:22px;padding:20px;box-shadow:0 6px 24px rgba(20,30,80,.12)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:2px solid var(--line);background:var(--bg);border-radius:99px;padding:9px 14px;font-weight:800;cursor:pointer;min-height:44px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go{background:var(--f);color:#fff;border:0;border-radius:14px;padding:13px 24px;font-weight:800;cursor:pointer;min-height:48px;font-size:18px}
+.go.sec2{background:var(--soft);color:var(--ink)}
+.go:disabled{opacity:.45;cursor:default}
+.hud{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:800;font-size:15px}
+.prog{height:12px;background:var(--soft);border-radius:99px;overflow:hidden;margin:8px 0 16px}
+.prog div{height:100%;background:var(--f);transition:width .3s}
+.tag{display:inline-block;font-size:13px;font-weight:800;color:#fff;border-radius:99px;padding:3px 10px;margin-right:6px}
+.typ{font-size:13px;font-weight:800;color:var(--mut)}
+.em{font-size:64px;text-align:center;line-height:1.2;margin-top:8px}
+.pr{font-size:21px;font-weight:800;margin:10px 0 14px;line-height:1.35}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 14px;cursor:pointer;min-height:48px;font-weight:700}
+.opt.sel{border-color:var(--r);background:color-mix(in srgb,var(--r) 12%,transparent)}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,transparent)}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,transparent)}
+.opt:disabled{cursor:default;color:inherit}
+.tf{grid-template-columns:1fr 1fr}.tf .opt{text-align:center;font-size:19px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
+.row select,.inp{width:100%;font-size:16px;padding:11px;border-radius:12px;border:2px solid var(--line);background:var(--bg);min-height:46px}
+.row.good select{border-color:var(--ok)}.row.wrong select{border-color:var(--bad)}
+.seq{min-height:52px;border:2px dashed var(--line);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.seq span{font-weight:800}
+.seq .ph{color:var(--mut);font-weight:400}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);font-weight:700}
+.seg{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.seg button{border:2px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;font-weight:800;cursor:pointer;min-height:44px;font-size:14px}
+.seg button.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cl.good{color:var(--ok)}.cl.wrong{color:var(--bad)}
+.fb{margin-top:16px;border-radius:14px;padding:14px 16px;font-size:16px}
+.fb.y{background:color-mix(in srgb,var(--ok) 15%,transparent)}.fb.n{background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.fb b{font-size:19px;display:block}
+.act{display:flex;justify-content:flex-end;gap:10px;margin-top:16px;flex-wrap:wrap}
+.score{font-family:"Baloo 2",sans-serif;font-size:64px;line-height:1;text-align:center;color:var(--f)}
+.tb{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) auto;gap:10px;align-items:center;margin:8px 0;font-weight:700;font-size:15px}
+.tb .t{height:16px;border-radius:99px;background:var(--soft);overflow:hidden}.tb .t div{height:100%}
+.chk{display:flex;align-items:center;gap:10px;font-weight:700;margin:6px 0 16px}
+.chk input{width:22px;height:22px}
+@media(max-width:520px){.row{grid-template-columns:1fr}.cl{grid-template-columns:1fr}.seg{justify-content:flex-start}.pr{font-size:19px}.tb{grid-template-columns:minmax(0,7em) minmax(0,1fr) auto}}
+</style>
+<section id="cuestionario"><div class="wrap">
+<h2 style="text-align:center">📝 Cuestionario: ¡demuestra lo que sabes!</h2>
+<p style="text-align:center;color:var(--mut);margin:8px auto 0;max-width:36em">60 preguntas de 7 tipos: opción múltiple, verdadero o falso, escribe, selecciona todas, relaciona, ordena y clasifica.</p>
+<div class="qz" id="quiz" aria-live="polite"></div>
+</div></section>
+
+<script>
+{
+const Q=[
+// ---------- RESPIRATORIO ----------
+{g:'r',t:'mc',em:'🫁',q:'¿Cómo se llaman estos órganos del pecho a donde llega el aire?',o:['Pulmones','Riñones','Estómago','Corazón'],a:0,e:'Los pulmones son dos órganos esponjosos donde llega el aire que respiramos.'},
+{g:'r',t:'order',q:'Ordena el camino que sigue el aire cuando inhalas.',o:['👃 Nariz','👄 Faringe','🗣️ Laringe','🧪 Tráquea','🌿 Bronquios','🫧 Alvéolos'],e:'Nariz → faringe → laringe → tráquea → bronquios → alvéolos (dentro de los pulmones).'},
+{g:'r',t:'mc',q:'¿Qué gas toma nuestro cuerpo del aire al respirar?',o:['Oxígeno','Dióxido de carbono','Humo','Vapor de agua'],a:0,e:'Inhalamos para obtener oxígeno, que las células necesitan para obtener energía.'},
+{g:'r',t:'mc',q:'¿Qué gas de desecho expulsamos al exhalar?',o:['Dióxido de carbono','Oxígeno','Hidrógeno','Helio'],a:0,e:'Las células producen dióxido de carbono como desecho y lo sacamos al exhalar.'},
+{g:'r',t:'tf',q:'La nariz calienta, humedece y limpia el aire antes de que llegue a los pulmones.',a:true,e:'¡Así es! Por eso es mejor respirar por la nariz que por la boca.'},
+{g:'r',t:'write',q:'En la ______ están las cuerdas vocales, que nos permiten hablar.',a:['laringe'],e:'La laringe contiene las cuerdas vocales, que vibran cuando pasa el aire.'},
+{g:'r',t:'mc',q:'¿En qué parte el oxígeno pasa a la sangre (intercambio de gases)?',o:['Alvéolos','Tráquea','Nariz','Faringe'],a:0,e:'Los alvéolos están rodeados de capilares: ahí el oxígeno entra a la sangre y sale el dióxido de carbono.'},
+{g:'r',t:'tf',q:'La tráquea se divide en dos bronquios, uno para cada pulmón.',a:true,e:'Correcto: un bronquio va al pulmón derecho y otro al izquierdo.'},
+{g:'r',t:'match',q:'Relaciona cada parte con su función.',p:[['👃 Nariz','Filtra y calienta el aire'],['🧪 Tráquea','Tubo que lleva el aire al pecho'],['🫧 Alvéolos','Intercambian gases con la sangre'],['🗣️ Laringe','Tiene las cuerdas vocales']],e:'Cada parte tiene un trabajo distinto en el camino del aire.'},
+{g:'r',t:'mc',q:'La faringe es un conducto que comparten…',o:['El aparato respiratorio y el digestivo','El corazón y el cerebro','Los huesos y los músculos','Las venas y las arterias'],a:0,e:'Por la faringe pasan el aire y también la comida.'},
+{g:'r',t:'multi',q:'Selecciona TODO lo que daña al sistema respiratorio.',o:['🚬 Humo del cigarro','🏭 Contaminación del aire','🌳 Respirar aire limpio en un parque','😷 Polvo y químicos fuertes','🏊 Nadar o hacer ejercicio'],a:[0,1,3],e:'El humo, la contaminación y el polvo irritan y enferman las vías respiratorias.'},
+{g:'r',t:'tf',q:'Si una persona fuma cerca de ti, el humo no te afecta porque tú no estás fumando.',a:false,e:'Falso. Quien respira el humo ajeno es un “fumador pasivo” y también se daña.'},
+{g:'r',t:'mc',q:'¿Qué enfermedad hace que los bronquios se cierren y cueste trabajo respirar?',o:['Asma','Caries','Gastritis','Fractura'],a:0,e:'En el asma los bronquios se inflaman y se cierran; se siente falta de aire y silbido al respirar.'},
+{g:'r',t:'write',q:'Los ______ son saquitos de aire diminutos que están dentro de los pulmones.',a:['alvéolos','alveolos','alveolo','alvéolo'],e:'Los alvéolos parecen racimos de uvas muy pequeñitos.'},
+{g:'r',t:'mc',q:'¿Cuál es el mejor hábito para cuidar tus pulmones?',o:['Hacer ejercicio y alejarte del humo','Respirar siempre por la boca','Quedarte en lugares con mucho polvo','Salir sin abrigo cuando hace mucho frío'],a:0,e:'El ejercicio fortalece la respiración y evitar el humo protege los pulmones.'},
+{g:'r',t:'tf',q:'Los vellos y el moco de la nariz atrapan polvo y microbios.',a:true,e:'¡Sí! Son como un filtro natural.'},
+{g:'r',t:'mc',em:'🤧',q:'Si tienes gripa, ¿qué debes hacer al toser o estornudar?',o:['Cubrirte con el codo','Toser hacia tus compañeros','Toser en tu mano y no lavarla','Aguantar la respiración todo el día'],a:0,e:'Cubrirte con el codo evita que los microbios lleguen a otras personas.'},
+{g:'r',t:'class',q:'¿A qué sistema pertenece cada parte?',k:['🫁 Respiratorio','❤️ Circulatorio'],o:[['Pulmones',0],['Corazón',1],['Tráquea',0],['Venas',1],['Bronquios',0],['Plaquetas',1]],e:'Pulmones, tráquea y bronquios llevan aire; corazón, venas y plaquetas son del sistema circulatorio.'},
+// ---------- CIRCULATORIO ----------
+{g:'c',t:'mc',em:'❤️',q:'¿Qué órgano bombea la sangre a todo el cuerpo?',o:['Corazón','Pulmón','Hígado','Estómago'],a:0,e:'El corazón es un músculo que funciona como una bomba.'},
+{g:'c',t:'mc',q:'¿Cuántas cavidades tiene el corazón?',o:['4','2','3','6'],a:0,e:'Tiene 2 aurículas (arriba) y 2 ventrículos (abajo).'},
+{g:'c',t:'match',q:'Relaciona cada parte con lo que hace.',p:[['📥 Aurículas','Reciben la sangre que llega al corazón'],['📤 Ventrículos','Bombean la sangre hacia fuera del corazón'],['🔴 Arterias','Llevan sangre del corazón al cuerpo'],['🔵 Venas','Regresan la sangre al corazón']],e:'Truco: Arterias = sAlen del corazón; Venas = Vuelven al corazón.'},
+{g:'c',t:'tf',q:'Las venas llevan la sangre DESDE el corazón hacia el cuerpo.',a:false,e:'Falso. Eso lo hacen las arterias. Las venas regresan la sangre al corazón.'},
+{g:'c',t:'mc',q:'¿Qué vasos sanguíneos son tan delgados como un cabello y llegan a cada célula?',o:['Capilares','Arterias','Venas','Bronquios'],a:0,e:'Los capilares son los vasos más finos; ahí la sangre entrega oxígeno y nutrientes.'},
+{g:'c',t:'match',q:'Relaciona cada parte de la sangre con su función.',p:[['🔴 Glóbulos rojos','Transportan oxígeno'],['⚪ Glóbulos blancos','Defienden contra microbios'],['🩹 Plaquetas','Tapan las heridas'],['💧 Plasma','Parte líquida de la sangre']],e:'La sangre tiene una parte líquida (plasma) y células con trabajos diferentes.'},
+{g:'c',t:'write',q:'Las ______ ayudan a que deje de salir sangre cuando te cortas.',a:['plaquetas','plaqueta'],e:'Las plaquetas forman un “tapón” llamado coágulo.'},
+{g:'c',t:'mc',q:'¿Cuál es una función del sistema circulatorio?',o:['Transportar oxígeno y nutrientes a las células','Digerir la comida','Mover los huesos','Producir la saliva'],a:0,e:'La sangre reparte oxígeno y nutrientes por todo el cuerpo.'},
+{g:'c',t:'tf',q:'La sangre recoge desechos como el dióxido de carbono y los lleva a los pulmones para expulsarlos.',a:true,e:'Correcto: así trabajan juntos el sistema circulatorio y el respiratorio.'},
+{g:'c',t:'multi',q:'Selecciona TODO lo que puede dañar al sistema circulatorio.',o:['🍟 Mucha comida chatarra y grasosa','🛋️ Pasar todo el día sentado','🥦 Comer frutas y verduras','🧂 Comer demasiada sal','🚬 Fumar'],a:[0,1,3,4],e:'La grasa, la sal, el sedentarismo y el tabaco dañan el corazón y los vasos sanguíneos.'},
+{g:'c',t:'mc',em:'🧂',q:'Comer demasiada sal puede causar…',o:['Presión alta (hipertensión)','Huesos más fuertes','Mejor vista','Más estatura'],a:0,e:'El exceso de sal hace que la sangre empuje con más fuerza las paredes de las arterias.'},
+{g:'c',t:'tf',q:'La grasa puede acumularse dentro de las arterias y hacer que la sangre pase con dificultad.',a:true,e:'Sí, por eso es importante comer sano y moverse.'},
+{g:'c',t:'mc',q:'¿Qué células de la sangre te defienden cuando tienes una infección?',o:['Glóbulos blancos','Glóbulos rojos','Plaquetas','Alvéolos'],a:0,e:'Los glóbulos blancos atacan a los microbios: son los soldados del cuerpo.'},
+{g:'c',t:'write',q:'El corazón es un ______ que nunca deja de trabajar.',a:['músculo','musculo'],e:'El corazón es un músculo especial que se contrae solo, día y noche.'},
+{g:'c',t:'mc',q:'La circulación menor (o pulmonar) lleva la sangre…',o:['Del corazón a los pulmones y de regreso','Del corazón a los pies','Del estómago al cerebro','De los riñones a la piel'],a:0,e:'En los pulmones la sangre recibe oxígeno y suelta dióxido de carbono, y luego vuelve al corazón.'},
+{g:'c',t:'order',q:'Ordena el recorrido de la sangre en la circulación mayor.',o:['❤️ Sale del corazón','🔴 Viaja por las arterias','🕸️ Llega a los capilares de las células','🔵 Regresa por las venas','❤️ Vuelve al corazón'],e:'Corazón → arterias → capilares → venas → corazón.'},
+{g:'c',t:'mc',q:'¿Qué hábito ayuda más a tu corazón?',o:['Hacer actividad física todos los días','Tomar refresco en lugar de agua','Ver pantallas toda la tarde','Comer papitas diario'],a:0,e:'El ejercicio fortalece el corazón, que también es un músculo.'},
+{g:'c',t:'tf',q:'Si una herida sangra mucho, hay que presionarla con una tela limpia y avisar a un adulto.',a:true,e:'Perder mucha sangre (hemorragia) es peligroso; presionar ayuda a detenerla.'},
+{g:'c',t:'mc',em:'🩸',q:'¿Qué transporta la sangre por todo el cuerpo?',o:['Oxígeno y nutrientes','Solo aire','Comida sin digerir','Sonidos'],a:0,e:'La sangre es el “camión de reparto” del cuerpo.'},
+// ---------- DIAFRAGMA ----------
+{g:'d',t:'mc',q:'¿Qué es el diafragma?',o:['Un músculo en forma de cúpula debajo de los pulmones','Un hueso del pecho','Una parte del corazón','Un tubo por donde pasa el aire'],a:0,e:'El diafragma es el músculo principal de la respiración.'},
+{g:'d',t:'tf',q:'El diafragma separa el tórax (pecho) del abdomen (panza).',a:true,e:'Correcto: está como un “piso” debajo de los pulmones y el corazón.'},
+{g:'d',t:'mc',em:'⬇️',q:'Cuando INHALAS, el diafragma…',o:['Se contrae y baja','Se relaja y sube','Desaparece','Se mueve hacia la espalda'],a:0,e:'Al bajar, deja más espacio y el aire entra a los pulmones.'},
+{g:'d',t:'mc',em:'⬆️',q:'Cuando EXHALAS, el diafragma…',o:['Se relaja y sube','Se contrae y baja','Se queda quieto para siempre','Se llena de aire'],a:0,e:'Al subir, el pecho se hace pequeño y el aire sale.'},
+{g:'d',t:'class',q:'¿Esto pasa al inhalar o al exhalar?',k:['⬇️ Inhalar','⬆️ Exhalar'],o:[['El diafragma baja',0],['Los pulmones se llenan de aire',0],['Sale el dióxido de carbono',1],['El diafragma sube',1],['El pecho se agranda',0],['Los pulmones se vacían',1]],e:'Inhalar: el diafragma baja y entra aire. Exhalar: sube y sale el aire.'},
+{g:'d',t:'write',q:'El ______ es el músculo principal de la respiración.',a:['diafragma'],e:'¡El diafragma! Trabaja incluso mientras duermes.'},
+{g:'d',t:'mc',q:'El hipo ocurre cuando…',o:['El diafragma se contrae de golpe, sin querer','El corazón se detiene','Los pulmones se llenan de agua','La tráquea se rompe'],a:0,e:'El hipo son contracciones repentinas del diafragma.'},
+{g:'d',t:'tf',q:'El diafragma es un hueso.',a:false,e:'Falso. Es un músculo; por eso puede contraerse y relajarse.'},
+{g:'d',t:'order',q:'Ordena lo que pasa cuando inhalas.',o:['El diafragma se contrae','El diafragma baja','El pecho tiene más espacio','El aire entra a los pulmones'],e:'Primero se contrae el diafragma, baja, se hace espacio y entra el aire.'},
+{g:'d',t:'mc',em:'🤚',q:'Pones la mano en tu panza y respiras profundo. Si la panza se infla, es porque…',o:['El diafragma baja y empuja los órganos del abdomen','Estás comiendo','El corazón crece','El aire se va al estómago'],a:0,e:'Al bajar, el diafragma empuja suavemente los órganos de la panza hacia afuera.'},
+// ---------- FRECUENCIA CARDÍACA ----------
+{g:'f',t:'mc',q:'¿Qué es la frecuencia cardíaca?',o:['Las veces que late el corazón en un minuto','Las veces que respiras en un día','La cantidad de sangre del cuerpo','El tamaño del corazón'],a:0,e:'Se mide en latidos por minuto (lpm).'},
+{g:'f',t:'mc',em:'✋',q:'¿Dónde puedes sentir tu pulso fácilmente?',o:['En la muñeca o en el cuello','En el cabello','En las uñas','En los dientes'],a:0,e:'Ahí hay arterias cerca de la piel y se siente cada latido.'},
+{g:'f',t:'mc',q:'En reposo, la frecuencia cardíaca normal de un niño de tu edad está aproximadamente entre…',o:['70 y 110 lpm','10 y 20 lpm','200 y 250 lpm','0 y 30 lpm'],a:0,e:'Aproximadamente 70 a 110 lpm en niños; en adultos, 60 a 100.'},
+{g:'f',t:'class',q:'¿La frecuencia cardíaca aumenta o disminuye?',k:['⬆️ Aumenta','⬇️ Disminuye'],o:[['🏃 Correr',0],['😴 Dormir',1],['😱 Sentir miedo',0],['📖 Leer tranquilo',1],['🤒 Tener fiebre',0],['🧘 Respirar lento y profundo',1]],e:'El ejercicio, las emociones fuertes y la fiebre la suben; el descanso y la relajación la bajan.'},
+{g:'f',t:'tf',q:'Entre más intenso es el ejercicio, más rápido late el corazón.',a:true,e:'Sí: caminar la sube un poco; correr, mucho más.'},
+{g:'f',t:'mc',q:'¿Por qué late más rápido el corazón cuando haces ejercicio?',o:['Porque los músculos necesitan más oxígeno','Porque el corazón está enfermo','Porque se acaba la sangre','Porque el diafragma deja de moverse'],a:0,e:'El corazón bombea más rápido para llevar más oxígeno a los músculos.'},
+{g:'f',t:'mc',em:'📊',q:'Ana midió su pulso: en reposo 85, después de caminar 110 y después de correr 160 lpm. ¿Qué concluye?',o:['Con más ejercicio, la frecuencia sube más','El ejercicio baja la frecuencia','La frecuencia nunca cambia','Caminar la sube más que correr'],a:0,e:'Mientras más intenso el ejercicio, más alta la frecuencia cardíaca.'},
+{g:'f',t:'tf',q:'Después del ejercicio, la frecuencia cardíaca vuelve a bajar poco a poco al descansar.',a:true,e:'Correcto. Eso es lo normal en un corazón sano.'},
+{g:'f',t:'match',q:'Relaciona cada palabra con su significado.',p:[['Taquicardia','Corazón demasiado rápido estando quieto'],['Bradicardia','Corazón demasiado lento'],['Reposo','Estar quieto y tranquilo'],['Pulso','Latido que se siente en las arterias']],e:'Taqui = rápido; bradi = lento.'},
+{g:'f',t:'mc',q:'Si tu corazón late muy rápido estando quieto y además te mareas o te duele el pecho, debes…',o:['Avisar a un adulto o ir al médico','Correr para que se calme','Tomar una bebida energética','Ignorarlo'],a:0,e:'Una frecuencia anormal con síntomas necesita que la revise un adulto o un médico.'},
+{g:'f',t:'tf',q:'Las bebidas con cafeína (refrescos de cola, café, bebidas energéticas) pueden acelerar el corazón.',a:true,e:'La cafeína es un estimulante y puede subir la frecuencia cardíaca.'},
+{g:'f',t:'write',q:'Para medir la frecuencia cardíaca, contamos los latidos durante un ______.',a:['minuto'],e:'Por eso se mide en latidos por minuto. También puedes contar 15 segundos y multiplicar por 4.'},
+{g:'f',t:'mc',em:'🏅',q:'Los deportistas bien entrenados suelen tener en reposo una frecuencia cardíaca…',o:['Más baja, porque su corazón es más fuerte','Más alta que todos','De cero latidos','Igual que cuando corren'],a:0,e:'Su corazón bombea más sangre en cada latido, así que necesita latir menos veces.'}
+];
+const T={r:['🫁 Respiratorio','#2f80ed'],c:['❤️ Circulatorio','#e63946'],d:['💨 Diafragma','#0f9d92'],f:['💓 Frecuencia','#d97b00']};
+const TL={mc:'Opción múltiple',tf:'Verdadero o falso',write:'✏️ Escribe la respuesta',multi:'☑️ Selecciona todas',match:'🔗 Relaciona',order:'🔢 Ordena',class:'🗂️ Clasifica'};
+const box=document.getElementById('quiz');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const idx=n=>[...Array(n).keys()];
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-zñ0-9 ]/g,'').replace(/^(el|la|los|las|un|una)\s+/,'').trim();
+let S;
+const fresh=()=>({scr:'start',topic:'all',mix:true,list:[],i:0,ok:0,streak:0,best:0,res:{},perm:{},cur:null,done:false,wv:''});
+function initCur(q){return q.t==='multi'?[]:q.t==='match'?q.p.map(()=>-1):q.t==='order'?[]:q.t==='class'?q.o.map(()=>-1):null}
+function begin(list){
+  S.list=S.mix?shuf(list):list.slice();S.i=0;S.ok=0;S.streak=0;S.best=0;S.res={};S.perm={};
+  S.list.forEach(id=>{const q=Q[id];const n=q.t==='match'?q.p.length:q.t==='tf'||q.t==='write'?0:q.o.length;S.perm[id]=shuf(idx(n))});
+  S.scr='q';S.done=false;S.cur=initCur(Q[S.list[0]]);S.wv='';render();box.scrollIntoView({block:'start'});
+}
+function isRight(q){
+  const c=S.cur;
+  if(q.t==='mc')return c===q.a;
+  if(q.t==='tf')return c===q.a;
+  if(q.t==='write')return q.a.some(x=>norm(x)===norm(S.wv));
+  if(q.t==='multi')return c.length===q.a.length&&q.a.every(x=>c.includes(x));
+  if(q.t==='match')return c.every((v,i)=>v===i);
+  if(q.t==='order')return c.length===q.o.length&&c.every((v,i)=>v===i);
+  if(q.t==='class')return c.every((v,i)=>v===q.o[i][1]);
+}
+function ready(q){const c=S.cur;
+  if(q.t==='write')return S.wv.trim()!=='';
+  if(q.t==='multi')return c.length>0;
+  if(q.t==='match'||q.t==='class')return c.every(v=>v>-1);
+  if(q.t==='order')return c.length===q.o.length;
+  return c!==null;
+}
+function check(){const id=S.list[S.i],q=Q[id];if(!ready(q))return;const r=isRight(q);S.res[id]=r;S.done=true;
+  if(r){S.ok++;S.streak++;S.best=Math.max(S.best,S.streak)}else S.streak=0;render()}
+function answerText(q){
+  if(q.t==='mc')return q.o[q.a];
+  if(q.t==='tf')return q.a?'Verdadero':'Falso';
+  if(q.t==='write')return q.a[0];
+  if(q.t==='multi')return q.a.map(i=>q.o[i]).join(' · ');
+  if(q.t==='order')return q.o.join(' → ');
+  return '';
+}
+function body(q,id){
+  const P=S.perm[id],c=S.cur,d=S.done;
+  if(q.t==='mc')return `<div class="opts">${P.map(i=>{let k='';if(d){if(i===q.a)k='good';else if(i===c)k='wrong'}return `<button class="opt ${k}" data-a="pick" data-v="${i}" ${d?'disabled':''}>${esc(q.o[i])}</button>`}).join('')}</div>`;
+  if(q.t==='tf')return `<div class="opts tf">${[true,false].map(v=>{let k='';if(d){if(v===q.a)k='good';else if(v===c)k='wrong'}return `<button class="opt ${k}" data-a="tf" data-v="${v}" ${d?'disabled':''}>${v?'✅ Verdadero':'❌ Falso'}</button>`}).join('')}</div>`;
+  if(q.t==='write')return `<input class="inp" id="wr" autocomplete="off" placeholder="Escribe aquí tu respuesta" value="${esc(S.wv)}" ${d?'disabled':''} style="${d?`border-color:var(--${S.res[id]?'ok':'bad'})`:''}">`;
+  if(q.t==='multi')return `<div class="opts">${P.map(i=>{const on=c.includes(i);let k=on?'sel':'';if(d){if(q.a.includes(i))k='good';else if(on)k='wrong'}return `<button class="opt ${k}" data-a="tog" data-v="${i}" ${d?'disabled':''}>${on?'☑️':'⬜'} ${esc(q.o[i])}</button>`}).join('')}</div>`;
+  if(q.t==='match')return q.p.map((pr,i)=>`<div class="row ${d?(c[i]===i?'good':'wrong'):''}"><b>${esc(pr[0])}</b><select data-m="${i}" aria-label="${esc(pr[0])}" ${d?'disabled':''}><option value="-1">Elige…</option>${P.map(j=>`<option value="${j}" ${c[i]===j?'selected':''}>${esc(q.p[j][1])}</option>`).join('')}</select>${d&&c[i]!==i?`<span style="grid-column:1/-1;color:var(--ok);font-size:15px;font-weight:700">✔ ${esc(pr[1])}</span>`:''}</div>`).join('');
+  if(q.t==='order')return `<div class="seq">${c.length?c.map((v,n)=>`<span style="color:${d?(v===n?'var(--ok)':'var(--bad)'):'inherit'}">${n+1}. ${esc(q.o[v])}</span>`).join(''):'<span class="ph">Toca las opciones en el orden correcto 👇</span>'}</div>
+   <div class="opts">${P.filter(i=>!c.includes(i)).map(i=>`<button class="opt" data-a="seq" data-v="${i}" ${d?'disabled':''}>${esc(q.o[i])}</button>`).join('')}</div>
+   ${!d&&c.length?'<div class="act" style="justify-content:flex-start;margin-top:10px"><button class="go sec2" data-a="undo">↩️ Deshacer</button></div>':''}`;
+  if(q.t==='class')return P.map(i=>{const it=q.o[i];return `<div class="cl ${d?(c[i]===it[1]?'good':'wrong'):''}"><span>${esc(it[0])}${d&&c[i]!==it[1]?` → ${esc(q.k[it[1]])}`:''}</span><div class="seg">${q.k.map((g,j)=>`<button class="${c[i]===j?'sel':''}" data-a="cls" data-i="${i}" data-v="${j}" ${d?'disabled':''}>${esc(g)}</button>`).join('')}</div></div>`}).join('');
+}
+function start(){
+  const cnt=g=>g==='all'?Q.length:Q.filter(q=>q.g===g).length;
+  box.innerHTML=`<h3>Elige qué quieres practicar</h3>
+  <div class="chips">${['all','r','c','d','f'].map(g=>`<button class="chip ${S.topic===g?'on':''}" data-a="topic" data-v="${g}">${g==='all'?'🌟 Todo':T[g][0]} (${cnt(g)})</button>`).join('')}</div>
+  <label class="chk"><input type="checkbox" id="mix" ${S.mix?'checked':''}> Revolver el orden de las preguntas</label>
+  <button class="go" data-a="begin">¡Empezar! 🚀</button>`;
+}
+function question(){
+  const id=S.list[S.i],q=Q[id],n=S.list.length,d=S.done,r=S.res[id];
+  box.innerHTML=`<div class="hud"><span>Pregunta ${S.i+1} de ${n}</span><span>⭐ ${S.ok} &nbsp; 🔥 ${S.streak}</span></div>
+  <div class="prog"><div style="width:${(S.i+(d?1:0))/n*100}%"></div></div>
+  <span class="tag" style="background:${T[q.g][1]}">${T[q.g][0]}</span><span class="typ">${TL[q.t]}</span>
+  ${q.em?`<div class="em" aria-hidden="true">${q.em}</div>`:''}
+  <div class="pr">${esc(q.q)}</div>
+  ${body(q,id)}
+  ${d?`<div class="fb ${r?'y':'n'}"><b>${r?['¡Muy bien! 🎉','¡Excelente! 🌟','¡Correcto! 💪','¡Eso es! 🙌'][S.i%4]:'¡Casi! Sigue intentando 💪'}</b>${!r&&answerText(q)?`Respuesta correcta: <strong>${esc(answerText(q))}</strong><br>`:''}${esc(q.e)}</div>`:''}
+  <div class="act">${d?`<button class="go" data-a="next">${S.i+1<n?'Siguiente ➡️':'Ver resultados 🏆'}</button>`:(q.t==='mc'||q.t==='tf'?'':`<button class="go" data-a="check" ${ready(q)?'':'disabled'}>Comprobar ✔️</button>`)}</div>`;
+  if(q.t==='write'&&!d){const w=document.getElementById('wr');w.focus({preventScroll:true});w.setSelectionRange(w.value.length,w.value.length)}
+}
+function end(){
+  const n=S.list.length,p=Math.round(S.ok/n*100);
+  const msg=p>=90?'¡Eres un experto del cuerpo humano! 🏆':p>=70?'¡Muy buen trabajo! Repasa lo que fallaste. 👏':p>=50?'¡Vas bien! Lee otra vez las tarjetas del repaso. 📖':'¡No te rindas! Repasa y vuelve a intentarlo. 💪';
+  const stars='⭐'.repeat(p>=90?3:p>=70?2:p>=50?1:0)||'💪';
+  const wrong=S.list.filter(id=>!S.res[id]);
+  const by=Object.keys(T).map(g=>{const ids=S.list.filter(id=>Q[id].g===g);if(!ids.length)return '';const k=ids.filter(id=>S.res[id]).length;return `<div class="tb"><span>${T[g][0]}</span><div class="t"><div style="width:${k/ids.length*100}%;background:${T[g][1]}"></div></div><span>${k}/${ids.length}</span></div>`}).join('');
+  box.innerHTML=`<div style="text-align:center;font-size:40px">${stars}</div><div class="score">${S.ok}/${n}</div>
+  <p style="text-align:center;font-weight:800;font-size:19px;margin:6px 0 4px">${p}% · ${msg}</p>
+  <p style="text-align:center;color:var(--mut);margin:0 0 14px">Mejor racha: 🔥 ${S.best}</p>${by}
+  <div class="act" style="justify-content:center">${wrong.length?`<button class="go" data-a="wrong">🔁 Repetir las ${wrong.length} que fallé</button>`:''}<button class="go sec2" data-a="home">🏠 Volver a empezar</button></div>`;
+}
+function render(){S.scr==='start'?start():S.scr==='end'?end():question()}
+box.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const a=b.dataset.a,v=b.dataset.v;
+  const id=S.list[S.i],q=Q[id];
+  if(a==='topic'){S.topic=v;render()}
+  else if(a==='begin'){S.mix=document.getElementById('mix').checked;begin(idx(Q.length).filter(i=>S.topic==='all'||Q[i].g===S.topic))}
+  else if(a==='pick'){S.cur=+v;check()}
+  else if(a==='tf'){S.cur=v==='true';check()}
+  else if(a==='tog'){const i=+v;S.cur=S.cur.includes(i)?S.cur.filter(x=>x!==i):[...S.cur,i];render()}
+  else if(a==='seq'){S.cur.push(+v);render()}
+  else if(a==='undo'){S.cur.pop();render()}
+  else if(a==='cls'){S.cur[+b.dataset.i]=+v;render()}
+  else if(a==='check')check();
+  else if(a==='next'){if(S.i+1<S.list.length){S.i++;S.done=false;S.cur=initCur(Q[S.list[S.i]]);S.wv='';render();box.scrollIntoView({block:'start'})}else{S.scr='end';render()}}
+  else if(a==='wrong')begin(S.list.filter(id=>!S.res[id]));
+  else if(a==='home'){const m=S.mix,t=S.topic;S=fresh();S.mix=m;S.topic=t;render()}
+});
+box.addEventListener('change',e=>{const s=e.target.closest('[data-m]');if(s){S.cur[+s.dataset.m]=+s.value;render()}});
+box.addEventListener('input',e=>{if(e.target.id==='wr'){S.wv=e.target.value;const c=box.querySelector('[data-a=check]');if(c)c.disabled=!S.wv.trim()}});
+box.addEventListener('keydown',e=>{if(e.target.id==='wr'&&e.key==='Enter')check()});
+// ================= TARJETAS =================
+const C=[
+{g:'r',em:'🌬️',t:'¿Para qué sirve el sistema respiratorio?',l:['Toma el oxígeno del aire.','Expulsa el dióxido de carbono, un desecho de las células.']},
+{g:'r',em:'👃',t:'Nariz',l:['Por aquí entra el aire.','Sus vellos y moco lo limpian.','Lo calienta y lo humedece.']},
+{g:'r',em:'👄',t:'Faringe',l:['Conducto detrás de la boca.','La comparten el aire y la comida.']},
+{g:'r',em:'🗣️',t:'Laringe',l:['Tiene las cuerdas vocales.','Vibran con el aire para que podamos hablar.']},
+{g:'r',em:'🧪',t:'Tráquea',l:['Tubo con anillos de cartílago.','Lleva el aire hacia el pecho.','Se divide en dos bronquios.']},
+{g:'r',em:'🌿',t:'Bronquios y bronquiolos',l:['Un bronquio va a cada pulmón.','Se dividen en ramitas muy finas: los bronquiolos.']},
+{g:'r',em:'🫁',t:'Pulmones',l:['Dos órganos esponjosos dentro del pecho.','Ahí llega el aire que respiramos.']},
+{g:'r',em:'🫧',t:'Alvéolos',l:['Saquitos de aire diminutos dentro de los pulmones.','El oxígeno pasa a la sangre.','Sale el dióxido de carbono.']},
+{g:'r',em:'🛤️',t:'El camino del aire',l:['👃 Nariz → 👄 Faringe → 🗣️ Laringe','→ 🧪 Tráquea → 🌿 Bronquios','→ 🫧 Alvéolos (en los pulmones)']},
+{g:'r',em:'⚠️',t:'Peligros para tus pulmones',l:['🚬 Humo del cigarro, aunque solo lo respires (fumador pasivo).','🏭 Contaminación, polvo y químicos fuertes.','🦠 Gripa, resfriado y neumonía.','🤧 Asma y alergias: cuesta respirar.','🌡️ Cambios bruscos de temperatura.']},
+{g:'r',em:'✅',t:'Cómo cuidarlos',l:['Respirar por la nariz.','Hacer ejercicio al aire libre.','Alejarte del humo.','Lavarte las manos y toser en el codo.','Abrigarte cuando hace frío.']},
+{g:'c',em:'🩸',t:'¿Para qué sirve el sistema circulatorio?',l:['Lleva oxígeno y nutrientes a todas las células.','Recoge desechos como el dióxido de carbono.','Defiende al cuerpo y ayuda a mantener su temperatura.']},
+{g:'c',em:'❤️',t:'Corazón',l:['Músculo del tamaño de tu puño.','Bombea la sangre sin parar.','Tiene 4 cavidades.']},
+{g:'c',em:'📥',t:'Aurículas',l:['Son 2, en la parte de arriba del corazón.','Reciben la sangre que llega.']},
+{g:'c',em:'📤',t:'Ventrículos',l:['Son 2, en la parte de abajo.','Bombean la sangre hacia fuera del corazón.']},
+{g:'c',em:'🔴',t:'Arterias',l:['Llevan la sangre DESDE el corazón hacia el cuerpo.','Truco: Arterias = sAlen.']},
+{g:'c',em:'🔵',t:'Venas',l:['Regresan la sangre HACIA el corazón.','Truco: Venas = Vuelven.']},
+{g:'c',em:'🕸️',t:'Capilares',l:['Finos como un cabello.','Llegan a cada célula del cuerpo.','Ahí se entregan el oxígeno y los nutrientes.']},
+{g:'c',em:'🔴',t:'Glóbulos rojos',l:['Transportan el oxígeno.','Le dan el color rojo a la sangre.']},
+{g:'c',em:'⚪',t:'Glóbulos blancos',l:['Nos defienden de los microbios.','Son los soldados del cuerpo.']},
+{g:'c',em:'🩹',t:'Plaquetas y plasma',l:['Plaquetas: tapan las heridas (forman un coágulo).','Plasma: la parte líquida de la sangre.']},
+{g:'c',em:'🔄',t:'Circulación menor y mayor',l:['Menor: corazón → pulmones → corazón.','Mayor: corazón → todo el cuerpo → corazón.']},
+{g:'c',em:'⚠️',t:'Peligros para tu corazón',l:['🍟 Comida chatarra y grasa: tapan las arterias.','🧂 Mucha sal: presión alta.','🛋️ Sedentarismo y obesidad.','🚬 Fumar y 😣 mucho estrés.','🩹 Hemorragias: perder mucha sangre.']},
+{g:'c',em:'✅',t:'Cómo cuidarlo',l:['Moverte todos los días.','Comer frutas, verduras y poca sal.','Tomar agua y dormir bien.','Herida que sangra: presionar con tela limpia y avisar a un adulto.']},
+{g:'d',em:'💨',t:'¿Qué es el diafragma?',l:['Un músculo con forma de cúpula.','Está debajo de los pulmones.','Separa el tórax (pecho) del abdomen (panza).','Es el músculo principal de la respiración.']},
+{g:'d',em:'⬇️',t:'Al inhalar',v:'in',l:['El diafragma se contrae y baja.','El pecho se agranda.','El aire entra a los pulmones.']},
+{g:'d',em:'⬆️',t:'Al exhalar',v:'out',l:['El diafragma se relaja y sube.','El pecho se hace pequeño.','El aire sale de los pulmones.']},
+{g:'d',em:'😮',t:'El hipo',l:['Son contracciones repentinas del diafragma.','Pasan sin que tú quieras.']},
+{g:'d',em:'🤚',t:'Pruébalo: mano en la panza',l:['Respira profundo: la panza se infla.','El diafragma bajó y empujó los órganos del abdomen.']},
+{g:'f',em:'💓',t:'¿Qué es la frecuencia cardíaca?',l:['Las veces que late el corazón en un minuto (lpm).','Se mide con el pulso, en la muñeca o el cuello.','Cuenta 1 minuto, o 15 segundos × 4.']},
+{g:'f',em:'📏',t:'Lo normal en reposo',l:['Niños de tu edad: unos 70 a 110 lpm.','Adultos: 60 a 100 lpm.']},
+{g:'f',em:'🏃',t:'Más ejercicio = más latidos',v:'bars',l:['Los músculos piden más oxígeno.','Al descansar, vuelve a bajar poco a poco.']},
+{g:'f',em:'⬆️',t:'La frecuencia aumenta con…',l:['🏃 Ejercicio (más intenso → más rápido)','😱 Miedo, nervios o mucha emoción','🤒 Fiebre y 🥵 calor','☕ Cafeína: refrescos de cola, bebidas energéticas']},
+{g:'f',em:'⬇️',t:'La frecuencia disminuye con…',l:['😴 Dormir','🪑 Descansar','🧘 Relajarte y respirar lento','🏅 Entrenar seguido: los deportistas tienen menos latidos en reposo']},
+{g:'f',em:'🐇',t:'Taquicardia',l:['Corazón demasiado rápido estando quieto.','Taqui = rápido.']},
+{g:'f',em:'🐢',t:'Bradicardia',l:['Corazón demasiado lento.','Bradi = lento.']},
+{g:'f',em:'🚨',t:'¿Cuándo avisar a un adulto?',l:['Subir mucho con el ejercicio es normal.','Avisa si está muy rápido o muy lento estando quieto…','…o si hay mareo, desmayo o dolor de pecho.']}
+];
+const VIS={in:'<div class="chest in" style="height:130px"><span class="lg" style="font-size:46px">🫁</span><span class="dm" style="top:92px"></span></div>',out:'<div class="chest out" style="height:130px"><span class="lg" style="font-size:46px">🫁</span><span class="dm" style="top:66px"></span></div>',
+bars:'<div class="bars">'+[['😴 Durmiendo',36,'~65'],['🪑 Reposo',47,'~85'],['🚶 Caminando',61,'~110'],['⚽ Corriendo',89,'~160']].map(b=>`<div class="bar"><span>${b[0]}</span><div style="width:${b[1]}%">${b[2]}</div></div>`).join('')+'</div>'};
+const fc=document.getElementById('fc');
+let K;
+const freshK=()=>({scr:'start',topic:'all',q:[],ok:0,no:0,seen:{},again:[]});
+function beginK(){K.q=idx(C.length).filter(i=>K.topic==='all'||C[i].g===K.topic);K.ok=0;K.no=0;K.seen={};K.again=[];K.total=K.q.length;K.scr='go';renderK()}
+function renderK(){
+  if(K.scr==='start'){const cnt=g=>g==='all'?C.length:C.filter(c=>c.g===g).length;
+    fc.innerHTML=`<div class="qz" style="margin:0"><h3>¿Qué tema quieres repasar?</h3><div class="chips">${['all','r','c','d','f'].map(g=>`<button class="chip ${K.topic===g?'on':''}" data-a="ktopic" data-v="${g}">${g==='all'?'🌟 Todo':T[g][0]} (${cnt(g)})</button>`).join('')}</div><button class="go" data-a="kbegin" style="background:var(--r)">Empezar tarjetas 📇</button></div>`;return}
+  if(K.scr==='end'){const first=K.total-K.again.length;
+    fc.innerHTML=`<div class="qz" style="margin:0;text-align:center"><div style="font-size:56px">🎉</div><div class="score" style="color:var(--r)">${K.total}/${K.total}</div><p style="font-weight:800;font-size:19px;margin:6px 0">¡Repasaste todas las tarjetas!</p><p style="margin:0 0 6px">✅ Okay a la primera: <b>${first}</b> · 🔁 Necesitaron repaso: <b>${K.again.length}</b></p>${K.again.length?`<p style="color:var(--mut);font-size:15px">Repasa otra vez: ${K.again.map(i=>esc(C[i].em+' '+C[i].t)).join(' · ')}</p>`:''}<div class="act" style="justify-content:center">${K.again.length?'<button class="go" data-a="kagain" style="background:var(--f)">🔁 Repasar solo esas</button>':''}<button class="go sec2" data-a="khome">📇 Otro tema</button><a class="go" href="#guiado" style="background:var(--d);text-decoration:none">🧠 Repaso guiado</a></div></div>`;return}
+  const id=K.q[0],c=C[id],left=K.q.length,done=K.total-left;
+  let d=.6;const step=()=>{const s=d;d+=.55;return s};
+  fc.innerHTML=`<div class="hud"><span>${T[c.g][0]}</span><span>Quedan ${left}</span></div><div class="prog"><div style="width:${done/K.total*100}%;background:var(--ok)"></div></div>
+  <div class="card" id="kc" style="--k:${T[c.g][1]}"><div class="band"></div>${K.seen[id]?'<span class="rep">🔁 Otra vez</span>':''}<div class="in">
+  <div class="ce" aria-hidden="true">${c.em}</div><h3>${esc(c.t)}</h3>
+  ${c.v?`<div class="vis" style="animation-delay:${step()}s">${VIS[c.v]}</div>`:''}
+  <ul>${c.l.map(x=>`<li style="animation-delay:${step()}s">${esc(x)}</li>`).join('')}</ul>
+  <div class="yn" style="animation-delay:${d}s"><button class="no" data-a="kno">🔁 No okay</button><button class="ok" data-a="kok">✅ Okay</button></div>
+  </div></div><div class="cnt"><span style="color:var(--ok)">✅ ${K.ok}</span><span style="color:var(--bad)">🔁 ${K.no}</span></div><p class="hint">Desliza ➡️ para Okay o ⬅️ para No okay</p>`;
+  const kc=document.getElementById('kc');let x0=null,dx=0;
+  kc.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;dx=0},{passive:true});
+  kc.addEventListener('touchmove',e=>{if(x0===null)return;dx=e.touches[0].clientX-x0;kc.style.transform=`translateX(${dx}px) rotate(${dx/25}deg)`},{passive:true});
+  kc.addEventListener('touchend',()=>{if(x0===null)return;x0=null;if(Math.abs(dx)>90)answerK(dx>0);else kc.style.transform=''});
+}
+let busy=false;
+function answerK(ok){if(busy||K.scr!=='go')return;busy=true;const kc=document.getElementById('kc');
+  const id=K.q.shift();if(ok)K.ok++;else{K.no++;K.seen[id]=1;if(!K.again.includes(id))K.again.push(id);K.q.push(id)}
+  if(!K.q.length)K.scr='end';
+  kc.style.transform='';kc.classList.add(ok?'gone-r':'gone-l');
+  setTimeout(()=>{busy=false;renderK()},matchMedia('(prefers-reduced-motion:reduce)').matches?0:300)}
+fc.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+  if(a==='ktopic'){K.topic=b.dataset.v;renderK()}
+  else if(a==='kbegin')beginK();
+  else if(a==='kok')answerK(true);
+  else if(a==='kno')answerK(false);
+  else if(a==='kagain'){const q=K.again.slice();K.q=q;K.total=q.length;K.ok=0;K.no=0;K.seen={};K.again=[];K.scr='go';renderK()}
+  else if(a==='khome'){const t=K.topic;K=freshK();K.topic=t;renderK()}});
+addEventListener('keydown',e=>{if(K.scr!=='go'||/input|select|textarea/i.test(e.target.tagName))return;const r=fc.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key==='ArrowRight')answerK(true);if(e.key==='ArrowLeft')answerK(false)});
+
+// ================= REPASO GUIADO =================
+const F=[
+{g:'r',x:'El aire entra por la {nariz}, donde los {vellos} y el {moco} lo limpian. Después pasa por la {faringe}, la {laringe} y la {tráquea}, que se divide en dos {bronquios}.',d:['boca','esófago','alvéolos','saliva','venas']},
+{g:'r',x:'Dentro de los {pulmones}, los bronquios se dividen en {bronquiolos}, que terminan en saquitos de aire llamados {alvéolos}. Ahí el {oxígeno} pasa a la {sangre} y sale el {dióxido de carbono}.',d:['capilares','nitrógeno','estómago','saliva']},
+{g:'r',x:'La {laringe} tiene las {cuerdas vocales}, que {vibran} con el aire para que podamos {hablar}. La {faringe} es un conducto que comparten el aire y la {comida}.',d:['tráquea','correr','agua','diafragma']},
+{g:'r',x:'El {humo} del cigarro, la {contaminación} y el {polvo} dañan los pulmones. Respirar el humo de otros nos convierte en fumadores {pasivos}. El {asma} cierra los {bronquios} y cuesta respirar.',d:['activos','caries','venas','vapor']},
+{g:'r',x:'Para cuidar el sistema respiratorio hay que respirar por la {nariz}, hacer {ejercicio}, lavarse las {manos}, toser en el {codo} y {abrigarse} cuando hace {frío}.',d:['boca','calor','pies','fumar']},
+{g:'c',x:'El {corazón} es un {músculo} del tamaño de tu {puño} que bombea la {sangre}. Tiene {cuatro} cavidades: dos {aurículas} arriba y dos {ventrículos} abajo.',d:['hueso','pulmón','tres','cabeza','alvéolos']},
+{g:'c',x:'Las {arterias} llevan la sangre {desde} el corazón hacia el cuerpo. Las {venas} la {regresan} al corazón. Los {capilares} son finos como un {cabello} y llegan a cada {célula}.',d:['bronquios','hueso','plaquetas','dedo']},
+{g:'c',x:'La parte líquida de la sangre es el {plasma}. Los glóbulos {rojos} transportan {oxígeno}, los glóbulos {blancos} nos {defienden} de los microbios y las {plaquetas} tapan las {heridas}.',d:['verdes','saliva','huesos','alvéolos']},
+{g:'c',x:'El sistema circulatorio {transporta} oxígeno y {nutrientes} a las células y recoge {desechos} como el {dióxido de carbono}. En la circulación {menor}, la sangre va del corazón a los {pulmones} y regresa.',d:['mayor','riñones','huesos','agua']},
+{g:'c',x:'Dañan al corazón la comida {chatarra} con mucha {grasa}, el exceso de {sal}, que causa presión {alta}, el {sedentarismo} y {fumar}. Una herida que sangra mucho es una {hemorragia}.',d:['agua','baja','fruta','fiebre']},
+{g:'d',x:'El {diafragma} es un {músculo} con forma de {cúpula} que está debajo de los {pulmones}. Separa el {tórax}, o pecho, del {abdomen}, o panza.',d:['hueso','corazón','cuello','triángulo']},
+{g:'d',x:'Al {inhalar}, el diafragma se {contrae} y {baja}; el pecho se {agranda} y el aire {entra} a los pulmones.',d:['relaja','sube','sale','exhalar']},
+{g:'d',x:'Al {exhalar}, el diafragma se {relaja} y {sube}; el pecho se hace más {pequeño} y el aire {sale} de los pulmones.',d:['contrae','baja','entra','grande']},
+{g:'d',x:'El {hipo} son contracciones {repentinas} del diafragma. Cuando respiras profundo, tu {panza} se infla porque el diafragma {baja} y empuja los órganos del {abdomen}.',d:['tos','lentas','cabeza','sube']},
+{g:'f',x:'La frecuencia {cardíaca} es el número de {latidos} del corazón en un {minuto}. Se mide tomando el {pulso} en la {muñeca} o en el {cuello}.',d:['segundo','respiraciones','rodilla','hora']},
+{g:'f',x:'En {reposo}, un niño de tu edad tiene normalmente entre {70} y {110} latidos por minuto. Un adulto tiene entre {60} y {100}.',d:['10','200','30','250']},
+{g:'f',x:'Con más {ejercicio}, el corazón late más {rápido} porque los {músculos} necesitan más {oxígeno}. Al {descansar}, la frecuencia vuelve a {bajar} poco a poco.',d:['lento','subir','huesos','dormir']},
+{g:'f',x:'La frecuencia {aumenta} con el ejercicio, el {miedo}, la {fiebre}, el {calor} y la {cafeína}. {Disminuye} al {dormir}, al descansar y al {relajarse}.',d:['frío','agua','correr','gritar']},
+{g:'f',x:'La {taquicardia} es un corazón demasiado {rápido} estando quieto, y la {bradicardia}, uno demasiado {lento}. Si hay {mareo} o dolor de {pecho}, hay que avisar a un {adulto}.',d:['asma','tos','compañero','hipo']},
+{g:'f',x:'Los {deportistas} entrenados tienen una frecuencia en reposo más {baja}, porque su corazón es más {fuerte} y bombea más {sangre} en cada latido.',d:['alta','débil','aire','niños']}
+];
+F.forEach(f=>{f.k=[];f.parts=f.x.split(/\{([^}]+)\}/).map((s,i)=>i%2?(f.k.push(s),{k:f.k.length-1}):s)});
+const SINGLE=0.3; // fracción de palabras clave que se borran de una en una
+const gb=document.getElementById('guide');
+let R;
+const freshR=()=>({scr:'start',topic:'all',list:[],fi:0,ord:[],hid:[],now:[],step:'read',ok:0,tot:0,pt:0,q:null,ans:[],res:[],wv:['',''],mast:0});
+const N=['①','②'];
+function distr(f,n){const ks=new Set(f.k.map(norm)),out=[];
+  for(const w of [...shuf(f.d),...shuf(F.filter(o=>o.g===f.g&&o!==f).flatMap(o=>o.k))]){const m=norm(w);if(!ks.has(m)&&!out.some(o=>norm(o)===m))out.push(w);if(out.length===n)break}return out}
+function beginR(){R.list=idx(F.length).filter(i=>R.topic==='all'||F[i].g===R.topic);R.fi=0;R.ok=0;R.tot=0;R.mast=0;R.scr='go';startFact();renderR();gb.scrollIntoView({block:'start'})}
+function startFact(){const f=F[R.list[R.fi]];R.ord=shuf(idx(f.k.length));R.hid=[];R.now=[];R.step='read'}
+function round(){const f=F[R.list[R.fi]],rest=R.ord.filter(i=>!R.hid.includes(i));
+  if(!rest.length){R.step='done';R.mast++;return}
+  const n=R.hid.length<Math.ceil(f.k.length*SINGLE)?1:Math.min(2,rest.length);
+  R.now=rest.slice(0,n);const w=R.now.map(i=>f.k[i]);
+  if(n===1)R.q={t:'mc',o:shuf([w[0],...distr(f,3)])};
+  else{const t=['match','class','fill'][R.pt++%3];R.q={t,o:shuf([...w,...distr(f,2)])}}
+  R.ans=R.q.t==='class'?R.q.o.map(()=>-1):['',''];R.wv=['',''];R.res=[];R.step='ask'}
+function readyR(){const q=R.q;if(q.t==='mc')return R.ans[0]!=='';if(q.t==='match')return R.now.every((_,j)=>R.ans[j]!=='');if(q.t==='fill')return R.now.every((_,j)=>R.wv[j].trim()!=='');return R.ans.every(v=>v>-1)}
+function checkR(){if(!readyR())return;const f=F[R.list[R.fi]],q=R.q;
+  R.res=R.now.map((i,j)=>{const w=f.k[i];
+    if(q.t==='mc'||q.t==='match')return R.ans[j]===w;
+    if(q.t==='fill')return norm(R.wv[j])===norm(w);
+    return q.o.every((o,c)=>o===w?R.ans[c]===j:(R.now.some(x=>f.k[x]===o)||R.ans[c]===2))});
+  R.tot++;if(R.res.every(Boolean))R.ok++;R.hid.push(...R.now);R.step='fb';renderR()}
+function txtR(f,mode){return f.parts.map(p=>{if(typeof p==='string')return esc(p);const i=p.k,w=f.k[i],ni=R.now.indexOf(i);
+  if(mode==='read'||mode==='done')return `<b>${esc(w)}</b>`;
+  if(ni>-1)return mode==='ask'?`<span class="gap now">${N[ni]}</span>`:`<span class="gap ${R.res[ni]?'gy':'gn'}">${esc(w)}</span>`;
+  if(R.hid.includes(i))return `<span class="gap">&nbsp;</span>`;
+  return esc(w)}).join('')}
+function askR(){const q=R.q,f=F[R.list[R.fi]];
+  if(q.t==='mc')return `<div class="pr">¿Qué palabra va en ①?</div><div class="opts">${q.o.map(o=>`<button class="opt" data-a="rmc" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+  if(q.t==='match')return `<div class="pr">🔗 Relaciona cada espacio con su palabra.</div>${R.now.map((_,j)=>`<div class="frow"><span>${N[j]}</span><select data-rm="${j}" aria-label="Espacio ${j+1}"><option value="">Elige…</option>${q.o.map(o=>`<option ${R.ans[j]===o?'selected':''}>${esc(o)}</option>`).join('')}</select></div>`).join('')}`;
+  if(q.t==='fill')return `<div class="pr">✏️ Escribe las palabras que faltan.</div>${R.now.map((_,j)=>`<div class="frow"><span>${N[j]}</span><input class="inp" id="rw${j}" data-rw="${j}" autocomplete="off" placeholder="Palabra ${N[j]}" value="${esc(R.wv[j])}"></div>`).join('')}`;
+  return `<div class="pr">🗂️ Clasifica: ¿la palabra va en ①, en ② o no va?</div>${q.o.map((o,c)=>`<div class="cl"><span>${esc(o)}</span><div class="seg">${['①','②','🚫 No va'].map((g,j)=>`<button class="${R.ans[c]===j?'sel':''}" data-a="rcls" data-i="${c}" data-v="${j}">${g}</button>`).join('')}</div></div>`).join('')}`}
+function renderR(){
+  if(R.scr==='start'){const cnt=g=>g==='all'?F.length:F.filter(f=>f.g===g).length;
+    gb.innerHTML=`<h3>¿Qué datos quieres repasar?</h3><div class="chips">${['all','r','c','d','f'].map(g=>`<button class="chip ${R.topic===g?'on':''}" data-a="rtopic" data-v="${g}">${g==='all'?'🌟 Todo':T[g][0]} (${cnt(g)} datos)</button>`).join('')}</div><button class="go" data-a="rbegin" style="background:var(--d)">¡Empezar! 🧠</button>`;return}
+  if(R.scr==='end'){const p=R.tot?Math.round(R.ok/R.tot*100):0;
+    gb.innerHTML=`<div style="text-align:center;font-size:40px">🏆</div><div class="score" style="color:var(--d)">${R.mast} datos</div><p style="text-align:center;font-weight:800;font-size:19px">¡Los dominaste todos! Aciertos: ${R.ok} de ${R.tot} rondas (${p}%).</p><div class="act" style="justify-content:center"><button class="go" data-a="rhome" style="background:var(--d)">🔁 Repasar otro tema</button><a class="go sec2" href="#cuestionario" style="text-decoration:none">📝 Ir al cuestionario</a></div>`;return}
+  const f=F[R.list[R.fi]],n=f.k.length,h=R.hid.length,st=R.step;
+  const lvl=st==='read'?'📖 Lee el dato':st==='done'?'🏆 ¡Dominado!':R.now.length===1?'Nivel 1 · una palabra':'Nivel 2 · dos palabras';
+  gb.innerHTML=`<div class="hud"><span>Dato ${R.fi+1} de ${R.list.length}</span><span>⭐ ${R.ok}/${R.tot}</span></div>
+  <div class="prog"><div style="width:${h/n*100}%;background:var(--d)"></div></div>
+  <span class="tag" style="background:${T[f.g][1]}">${T[f.g][0]}</span><span class="lvl">${lvl}</span><span class="typ"> · ${h}/${n} palabras borradas</span>
+  <div class="fact">${txtR(f,st)}</div>
+  ${st==='ask'?askR():''}
+  ${st==='fb'?`<div class="fb ${R.res.every(Boolean)?'y':'n'}"><b>${R.res.every(Boolean)?['¡Muy bien! 🎉','¡Excelente! 🌟','¡Eso es! 🙌'][R.tot%3]:'¡Casi! Mira las palabras correctas 👆'}</b>${R.now.map((i,j)=>`${R.now.length>1?N[j]+' ':''}<strong>${esc(f.k[i])}</strong>`).join(' · ')}</div>`:''}
+  ${st==='done'?`<div class="fb y"><b>¡Ya te sabes este dato! 🏆</b>Léelo una vez más completo.</div>`:''}
+  <div class="act">${st==='read'?'<button class="go" data-a="rok" style="background:var(--d)">¡Ok, ya lo leí! 👍</button>':st==='ask'?(R.q.t==='mc'?'':`<button class="go" data-a="rcheck" ${readyR()?'':'disabled'}>Comprobar ✔️</button>`):st==='fb'?'<button class="go" data-a="rok" style="background:var(--d)">Ok, seguir 👍</button>':`<button class="go" data-a="rnext" style="background:var(--d)">${R.fi+1<R.list.length?'Siguiente dato ➡️':'Ver resultados 🏆'}</button>`}</div>`;
+}
+gb.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const a=b.dataset.a,v=b.dataset.v;
+  if(a==='rtopic'){R.topic=v;renderR()}
+  else if(a==='rbegin')beginR();
+  else if(a==='rok'){round();renderR()}
+  else if(a==='rmc'){R.ans=[v];checkR()}
+  else if(a==='rcls'){R.ans[+b.dataset.i]=+v;renderR()}
+  else if(a==='rcheck')checkR();
+  else if(a==='rnext'){if(R.fi+1<R.list.length){R.fi++;startFact()}else R.scr='end';renderR();gb.scrollIntoView({block:'start'})}
+  else if(a==='rhome'){const t=R.topic;R=freshR();R.topic=t;renderR()}});
+gb.addEventListener('change',e=>{const s=e.target.closest('[data-rm]');if(s){R.ans[+s.dataset.rm]=s.value;renderR()}});
+gb.addEventListener('input',e=>{const t=e.target.closest('[data-rw]');if(t){R.wv[+t.dataset.rw]=t.value;const c=gb.querySelector('[data-a=rcheck]');if(c)c.disabled=!readyR()}});
+gb.addEventListener('keydown',e=>{if(e.target.closest('[data-rw]')&&e.key==='Enter')checkR()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rt]');if(b){R=freshR();R.topic=b.dataset.rt;beginR()}});
+const boot=d=>{d=d||{};S=d.S&&d.S.scr?d.S:fresh();R=d.R&&d.R.scr?d.R:freshR();K=d.K&&d.K.scr?d.K:freshK();render();renderR();renderK()};
+window.claude?.hot?.snapshot?.(()=>({S,R,K}));
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
